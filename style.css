@@ -1,0 +1,59 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  font-family: sans-serif; 
+}
+
+.grid-container {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}
+
+.page-header {
+  background-color: lightblue; 
+  padding: 10px 20px;
+  height: auto;
+}
+
+.page-header h1 {
+  margin: 0; 
+  color: black; 
+  text-align: center;
+}
+
+.main-article {
+  background-color: lightcoral; 
+  padding: 25px; 
+}
+
+.main-article h2 {
+  text-align: center; 
+  color: black; 
+}
+
+.main-article .p-satu {
+  text-align: justify; 
+  font-size: 18px; 
+  color: black; 
+  margin-bottom: 15px; 
+}
+
+.main-article .p-dua {
+  text-align: justify; 
+  font-size: 18px; 
+  color: black; 
+  margin-top: 10px; 
+}
+
+.page-footer {
+  background-color: lightpink; 
+  color: black;
+  padding: 15px 20px;
+  text-align: center;
+}
+
+#gambar-artikel {
+  float: left;  
+  margin-right: 15px; 
+  margin-bottom: 5px; 
+}
